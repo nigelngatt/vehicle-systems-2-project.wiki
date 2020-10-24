@@ -1,0 +1,94 @@
+# Welcome to the vehicle-systems-2-project wiki!
+
+## Project Description
+
+During the course offered at LTU (E0009E) Vehicle Systems 2
+I decided to take a closer look at the data displayed in the dashboard of vehicles.
+
+So with my knowledge of the web and different engineering technologies integrated there, I put some nice data together (mostly out-sourced other programmers) to good usage.
+
+I display speed, acceleration, air pressure, temperature, location, maps and even the lift- and weight-capacity of the vehicle.
+
+All and all, it is a nice set of features for a modern car.
+
+It is all displayed in the web however so it's considered a emulator and not a real vehicle.
+
+### Project Requirements
+
+The course requires you to go deeper into areas such that are affected by microcontrollers.
+
+We have to learn and show our understanding in ther following areas also 
+
+* ADC
+* USART
+* GPIO
+* Interurpts
+* PWM
+* CAN
+
+To get this task done I work through an ARM-based environment.
+It offers me plenty of tools to connect the components as a mind-map. Before actually starting to connect them IRL.
+
+*I use Visual Studio as an IDE.
+*I also have the drivers, libraries and other frameworks required to get the project finished.
+
+I finish the project with a real-world part. Where all the components are displayed. However the primary work is done on the web.
+
+### Programming languages
+* C++/C
+* PHP
+* JavaScript
+
+### Code sample ( JavaScript ) 
+```
+var programmaticSlider = new google.visualization.ControlWrapper({
+ 'controlType': 'CategoryFilter'
+ 'containerId': 'programmatic_control_div',
+ 'options': {
+  'filterColumnLabel': 'Modify the data',
+  'ui': {'labelStacking': 'vertical' }
+ }
+});
+```
+
+### Code sample ( C ) 
+```
+#include <header>
+#define VEHICLE_SYSTEMS 1
+void gwf();
+int main(){
+asm330lhh_acceleration_get(...);
+// ...
+}
+```
+
+### Code sample ( PHP )
+```
+include 'file'
+class Vehicle_Systems{
+ public function __construct(){}
+ public function soon_done(){
+  return "Soon done.";
+ }
+ public function GWF(){
+  echo "So, this project needs to be finished in days.";
+  printf("%s", soon_done());
+ }
+}
+```
+
+ ### Links
+[STMicroelectronics / C drivers ( Pressure sensor )](https://github.com/STMicroelectronics/STMems_Standard_C_drivers/tree/master/asm330lhh_STdC)
+
+[STMicroelectronics C Driver ( Accelerometer ) ](https://github.com/STMicroelectronics/STMems_Standard_C_drivers/tree/master/lps33k_STdC)
+
+### Ackreditations
+
+Thanks to codes/references provided by
+[PHP](https://php.net)
+[CPP Reference](https://cppreference.com)
+[Microsoft Docs](docs.microsoft.com)
+[Javascript](https://javascript.com)
+[Google](https://developer.google.com)
+[Mozilla Reference](https://developer.mozilla.org)
+[Visual Studio 2019](https://microsoft.com)
