@@ -76,7 +76,9 @@ pwm.period(10);
 SPI.frequency(HZ);
 SPI.write(0x00);
 // Retreive battery info from the device
-BatteryService(
+BLE ble;
+uint8_t battery;
+printf("%s", BatteryService(ble, battery));
 // CAN
 CAN();
 CanMessage msg;
