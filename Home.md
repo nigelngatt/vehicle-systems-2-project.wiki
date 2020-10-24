@@ -58,6 +58,11 @@ var programmaticSlider = new google.visualization.ControlWrapper({
 #include <spi.h>
 #include <batteryservice.h>
 #include <can.h>
+#include <interruptin.h>
+#include <lowpowertimer.h>
+#include <chrono>
+#include <stdio.h>
+#include <i2c.h>
 
 #define VEHICLE_SYSTEMS 1
 #define HZ 1
@@ -83,7 +88,26 @@ printf("%s", BatteryService(ble, battery));
 CAN();
 CanMessage msg;
 CAN.write(msg(0, 0, 1);
-// 
+// Interruptions...
+void cb_fun(void){printf("%s", "Event occurred");}
+InterruptIn interrupt(PinName pin);
+interrupt(pin).read();
+interrupt(pin).rise(&cb_fun);
+// Timer info
+Timer timer();
+timer.start();
+printf("%s", timer.read());
+timer.stop();
+// Display date and time
+printf("Current time in hours is : %d\n", std::chrono::hours);
+printf("Current time in minutes is : %d\n", std::chrono::minutes);
+printf("Current time in seconds is : %d\n", std::chrono::seconds);
+// I2C
+I2C itwoc(PinName sda, PinName scl);
+itwoc.frequency(HZ);
+char address = 0x00;
+char data[2];
+itwoc.read(address, data, 2);
 }
 ```
 
@@ -99,6 +123,12 @@ class Vehicle_Systems{
   echo "So, this project needs to be finished in days.";
   printf("%s", soon_done());
  }
+
+public function Convert_Hex(hex){
+ hex = 0xFF;
+ return hexdec(hex);
+}
+
 }
 ```
 
