@@ -53,12 +53,35 @@ var programmaticSlider = new google.visualization.ControlWrapper({
 
 ### Code sample ( C ) 
 ```
-#include <header>
+#include <analogin.h>
+#include <pwmout.h>
+#include <spi.h>
+#include <batteryservice.h>
+#include <can.h>
+
 #define VEHICLE_SYSTEMS 1
+#define HZ 1
 void gwf();
 int main(){
-asm330lhh_acceleration_get(...);
-// ...
+// Check the temperature by accessing one of the analog pins
+AnalogIn tmp(PinName pin);
+PwmOut pwm(PinName pin);
+SPI(PinName mosi, PinName, miso, PinName sclk, PinName NC);
+BatteryService(BLE &_ble, uint8_t level);
+CAN(PinName rd, PinName td);
+printf("Current temperature is : %f", tmp.read());
+// Make the PWM LED light every 10 seconds
+pwm.period(10);
+// Work with SPI
+SPI.frequency(HZ);
+SPI.write(0x00);
+// Retreive battery info from the device
+BatteryService(
+// CAN
+CAN();
+CanMessage msg;
+CAN.write(msg(0, 0, 1);
+// 
 }
 ```
 
